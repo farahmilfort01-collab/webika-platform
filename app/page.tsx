@@ -21,8 +21,5 @@ export default function Home() {
       <div className="g3">{ADV.map((a, i) => <div className="adv" key={i}><span className="n">0{i + 1}</span><h3>{a[0]}</h3><p>{a[1]}</p></div>)}</div></div></section>
     <section className="sec" style={{ background: 'var(--soft)' }}><div className="wrap"><div className="head"><span className="eye">Nos modèles</span><h2>Un aperçu de la bibliothèque.</h2><p>Trois modèles parmi cinquante. Ouvrez une démonstration pour voir le site complet.</p></div>
       <div className="g3">{feat.map((t: any) => <Card key={t.id} t={t} />)}</div><div style={{ marginTop: 28 }}><Link href="/modeles" className="btn b-ink">Voir les 50 modèles</Link></div></div></section>
-    <section className="sec"><div className="wrap"><div className="card" style={{ display: 'flex', flexWrap: 'wrap', gap: 16, alignItems: 'center', justifyContent: 'space-between' }}>
-      <p style={{ font: '700 24px/1.2 var(--disp)', maxWidth: 640 }}>Un problème précis à régler ? Trouvez la solution adaptée à votre entreprise.</p>
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}><Link href="/besoins" className="btn b-blue">Trouver ma solution</Link><Link href="/tarifs" className="btn b-line">Voir les tarifs</Link></div></div></div></section>
   </>);
 }
