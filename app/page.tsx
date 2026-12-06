@@ -15,8 +15,8 @@ export default function Home() {
         <p className="lead">Créez une présence digitale professionnelle en quelques étapes. Découvrez nos modèles, choisissez votre style et donnez une nouvelle dimension à votre entreprise.</p>
         <div className="cta"><Link href="/modeles" className="btn b-coral">Découvrir les modèles</Link><Link href="/creer" className="btn b-white">Créer mon site</Link></div>
       </div>
-      <div className="hero-scroll" aria-hidden="true"></div>
     </section>
+    <div className="marq" role="list" aria-label="Points clés WEBIKA"><div><span>50 modèles</span><span>Dès 190 €</span><span>En ligne en 7 jours</span><span>Démo avant de payer</span><span>Paiement en plusieurs fois</span><span>50 modèles</span><span>Dès 190 €</span><span>En ligne en 7 jours</span><span>Démo avant de payer</span><span>Paiement en plusieurs fois</span></div></div>
     <section className="sec"><div className="wrap"><div className="head"><span className="eye">Pourquoi WEBIKA</span><h2>Simple, rapide, à votre image.</h2></div>
       <div className="g3">{ADV.map((a, i) => <div className="adv" key={i}><span className="n">0{i + 1}</span><h3>{a[0]}</h3><p>{a[1]}</p></div>)}</div></div></section>
     <section className="sec" style={{ background: 'var(--soft)' }}><div className="wrap"><div className="head"><span className="eye">Nos modèles</span><h2>Un aperçu de la bibliothèque.</h2><p>Trois modèles parmi cinquante. Ouvrez une démonstration pour voir le site complet.</p></div>
